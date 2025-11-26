@@ -1,0 +1,6 @@
+### GET request check if JWT token is valid
+#GET https://localhost:8081/api/v1/token/valid
+GET https://localhost:8444/api/v1/token/valid
+Content-Type: application/json
+Cookie: accessToken=eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxMSx4YnNtdnV6ZmF5eXpqeGR4YWtAY2twdHIuY29tIiwiaXNzIjoiRGJDb25uZWN0aW9uQXBwIiwicm9sZXMiOlt7ImlkIjoxLCJuYW1lIjoiUk9MRV9VU0VSIn1dLCJpYXQiOjE3Mzk1NTUzOTYsImV4cCI6MTczOTU1ODk5Nn0.LzbaROXkuv90c80Ynneh5qdGwdhA9fyZLwX0q_mU2ua61a_xOrVa11fCNNoHZVwgB9L_-O97SL5yR0VgSyb1pQ
+###
